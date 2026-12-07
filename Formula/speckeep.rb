@@ -6,8 +6,8 @@
 class Speckeep < Formula
   desc "Lightweight Spec-Driven Development kit for development agents and humans"
   homepage "https://github.com/bzdvdn/speckeep"
-  url "https://github.com/bzdvdn/speckeep/archive/refs/tags/v1.4.1.tar.gz"
-  sha256 "fad63cb800727859acd64530eb35aebf7d80564eb62659515e30e947e38ab20a"
+  url "https://github.com/bzdvdn/speckeep/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "aea382cce866a942f729f711602284d53fb3545de08f93c1a65ff462db4f403d"
   license "MIT"
 
   depends_on "go" => :build
